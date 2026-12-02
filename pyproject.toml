@@ -1,0 +1,78 @@
+[project]
+name = "templify-core"
+version = "0.1.0"
+description = "Fill Word, text, Markdown, HTML and JSON templates with data: the core behind templify-cli and the web app."
+readme = "README.md"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+authors = [
+    { name = "aaltatan", email = "a.altatan@gmail.com" }
+]
+requires-python = ">=3.12"
+keywords = ["template", "templating", "jinja2", "docx", "word", "excel", "mail-merge", "document-generation"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Office/Business",
+    "Topic :: Text Processing :: Markup",
+    "Typing :: Typed",
+]
+dependencies = [
+    "docxtpl>=0.20.2",
+    "jinja-types>=0.2.0",
+    "jinja2>=3.1.6",
+    "jsonschema>=4.26.0",
+    "openpyxl>=3.1.5",
+    "pyrecords>=0.2.0",
+    "pyspecification>=4.1.1",
+]
+
+[project.urls]
+Repository = "https://github.com/aaltatan/templify"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "templify"
+
+[dependency-groups]
+dev = ["mypy>=2.4.1", "pytest>=9.2.0", "python-docx", "ruff>=0.17.4", "types-openpyxl", "types-jsonschema"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = [
+    "F", "E", "W", "C90", "I", "N", "D", "UP", "YTT", "ANN", "ASYNC", "S", "BLE", "FBT", "B",
+    "A", "COM", "C4", "DTZ", "T10", "EM", "EXE", "FA", "ISC", "ICN", "LOG", "G", "INP", "PIE",
+    "T20", "PYI", "PT", "Q", "RSE", "RET", "SLF", "SLOT", "SIM", "TID", "TC", "INT", "ARG",
+    "PTH", "TD", "FIX", "PGH", "PL", "TRY", "FLY", "PERF", "FURB", "RUF",
+]
+ignore = [
+    "ANN201", "ANN401",
+    "D100", "D101", "D102", "D103", "D104", "D105", "D106", "D107",
+    "D203", "D211", "D212", "D213",
+    "COM812", "PT", "UP045", "INP001", "S101", "PLR2004",
+]
+
+[tool.ruff.format]
+quote-style = "double"
+docstring-code-format = true
+
+[tool.mypy]
+strict = true
+files = ["src"]
+
+[[tool.mypy.overrides]]
+module = ["docxtpl.*", "pyspecification.*"]
+ignore_missing_imports = true
