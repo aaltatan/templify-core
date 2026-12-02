@@ -2,7 +2,7 @@
 
 `pip install templify-core`, then `import templify`.
 
-The core of [templify](https://github.com/aaltatan/templify): fill Word, text, Markdown, HTML
+The core of [templify](https://github.com/aaltatan/templify-cli): fill Word, text, Markdown, HTML
 and JSON templates with data. No CLI or web code here; `templify-cli` and the web app build on it.
 
 | Module | What it does |
