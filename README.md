@@ -1,5 +1,7 @@
 # templify-core
 
+![templify-core banner](https://raw.githubusercontent.com/aaltatan/templify-core/main/.github/social-preview.png)
+
 `pip install templify-core`, then `import templify`.
 
 The core of [templify](https://github.com/aaltatan/templify-cli): fill Word, text, Markdown, HTML
