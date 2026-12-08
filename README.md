@@ -23,3 +23,7 @@ writer = writers.create(template)
 for path in write_multiple(writer, [{"name": "Rama"}], output_dir=Path("out"), extension="docx"):
     print(path)
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
