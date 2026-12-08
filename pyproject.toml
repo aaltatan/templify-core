@@ -1,6 +1,6 @@
 [project]
 name = "templify-core"
-version = "0.1.1"
+version = "0.1.2"
 description = "Fill Word, text, Markdown, HTML and JSON templates with data: the core behind templify-cli and the web app."
 readme = "README.md"
 license = "MIT"
